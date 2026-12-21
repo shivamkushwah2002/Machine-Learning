@@ -1,0 +1,1001 @@
+area_sqft,bedrooms,property_age_years,neighborhood,property_type,condition,school_quality,sale_price
+858,5,71,Hillcrest,Condo,Needs renovation,High,208955.06
+2845,4,5,Suburb,Detached,Needs renovation,Top,661309.86
+2498,3,32,Hillcrest,Apartment,Good,High,562039.85
+1873,5,37,Hillcrest,Condo,Good,High,480956.63
+1856,1,64,Suburb,Detached,Excellent,Average,445087.8
+3090,5,10,Riverside,Detached,Excellent,Low,722738.98
+849,5,35,Suburb,Condo,Fair,Average,276681.19
+2623,3,12,Riverside,Townhouse,Excellent,High,656721.44
+1184,4,63,Suburb,Apartment,Good,Low,243940.73
+873,3,51,Hillcrest,Apartment,Fair,Low,195367.4
+2127,2,40,Riverside,Condo,Excellent,Average,532788.41
+3430,4,31,Suburb,Detached,Needs renovation,Top,732312.69
+2734,2,12,Downtown,Townhouse,Good,High,610193.6
+2808,2,74,Suburb,Condo,Excellent,High,607926.76
+2681,3,52,Riverside,Condo,Good,High,568257.59
+2880,5,25,Riverside,Apartment,Excellent,Low,643578.88
+2088,2,33,Suburb,Condo,Needs renovation,Average,333158.65
+971,3,58,Downtown,Apartment,Good,Low,251735.05
+3036,1,58,Suburb,Apartment,Excellent,Top,604995.64
+1906,1,37,Suburb,Townhouse,Good,Top,439284.24
+2051,1,24,Riverside,Apartment,Excellent,Average,452477.52
+1675,1,53,Downtown,Apartment,Fair,Average,373925.32
+1129,5,53,Riverside,Townhouse,Good,Average,365076.51
+3288,5,48,Downtown,Condo,Fair,Top,724802.83
+2867,5,5,Riverside,Condo,Excellent,Average,688159.44
+2467,1,38,Suburb,Apartment,Needs renovation,Top,432523.93
+1767,1,49,Downtown,Apartment,Fair,Average,373610.16
+2986,2,76,Suburb,Condo,Needs renovation,High,499857.0
+2182,3,42,Downtown,Townhouse,Good,High,525426.57
+1886,2,27,Hillcrest,Condo,Needs renovation,Average,398644.82
+1906,3,45,Suburb,Townhouse,Fair,Top,405122.52
+1259,1,14,Riverside,Townhouse,Excellent,High,375076.12
+867,4,7,Suburb,Condo,Fair,Top,223227.23
+2208,2,54,Downtown,Condo,Needs renovation,Top,475444.76
+3175,1,79,Downtown,Condo,Needs renovation,Low,590921.67
+785,4,68,Hillcrest,Apartment,Needs renovation,Low,151130.63
+3089,5,47,Hillcrest,Townhouse,Excellent,High,775264.98
+3000,1,3,Downtown,Townhouse,Good,Average,653147.45
+1402,3,80,Riverside,Condo,Excellent,Average,337268.11
+2432,5,36,Downtown,Condo,Needs renovation,Low,471781.0
+1079,4,23,Riverside,Condo,Fair,Average,265825.86
+2799,5,72,Riverside,Townhouse,Needs renovation,Average,553325.29
+2632,3,60,Riverside,Detached,Fair,Average,548305.52
+1628,2,60,Suburb,Apartment,Good,High,292723.97
+797,4,22,Downtown,Condo,Excellent,High,298784.27
+3415,1,80,Hillcrest,Apartment,Fair,Average,570170.9
+1892,2,36,Suburb,Condo,Excellent,Low,419446.31
+3190,4,43,Hillcrest,Apartment,Good,High,740097.36
+2566,4,60,Downtown,Condo,Fair,Low,549941.46
+2858,1,53,Suburb,Condo,Excellent,Average,521340.37
+2804,3,13,Hillcrest,Condo,Fair,Average,629546.9
+1164,2,24,Downtown,Condo,Needs renovation,Low,265330.01
+1655,3,29,Hillcrest,Detached,Excellent,Average,439167.5
+1953,5,76,Riverside,Detached,Excellent,Average,490559.96
+2044,1,57,Hillcrest,Apartment,Needs renovation,Top,416008.06
+727,5,29,Riverside,Condo,Excellent,Top,333520.84
+2185,3,59,Hillcrest,Detached,Excellent,Low,498472.62
+1047,4,59,Downtown,Townhouse,Excellent,High,373628.55
+2756,3,31,Riverside,Apartment,Fair,High,505742.49
+2581,2,32,Riverside,Townhouse,Good,Average,554209.45
+3276,4,72,Downtown,Apartment,Good,Average,696328.92
+2760,4,45,Riverside,Apartment,Good,Top,614759.86
+1663,1,12,Riverside,Townhouse,Good,Average,388066.56
+3406,4,58,Downtown,Townhouse,Good,Low,741113.66
+1791,4,47,Suburb,Detached,Good,Average,452448.8
+1545,2,41,Suburb,Condo,Good,Average,357950.99
+3226,5,58,Hillcrest,Detached,Good,Average,750338.56
+1674,4,73,Suburb,Condo,Needs renovation,Low,290654.37
+821,2,26,Downtown,Townhouse,Needs renovation,Low,211702.71
+1962,1,33,Downtown,Apartment,Excellent,Top,507098.22
+2908,4,15,Riverside,Apartment,Excellent,Low,645177.72
+1149,2,52,Riverside,Detached,Good,High,323088.51
+1942,4,32,Downtown,Detached,Needs renovation,High,443450.79
+976,3,27,Hillcrest,Detached,Excellent,High,353497.21
+2591,3,56,Suburb,Condo,Needs renovation,Top,479929.64
+1980,1,33,Suburb,Apartment,Fair,Low,339736.3
+1557,4,37,Downtown,Detached,Fair,Average,445980.31
+1258,1,35,Hillcrest,Townhouse,Needs renovation,Low,240895.07
+2237,3,20,Downtown,Apartment,Excellent,High,590746.91
+2543,5,10,Riverside,Detached,Good,High,680722.89
+3327,5,67,Riverside,Detached,Fair,Top,722773.83
+1868,5,7,Hillcrest,Condo,Good,Average,504807.26
+1066,5,26,Riverside,Detached,Needs renovation,Low,267391.8
+3015,3,54,Downtown,Detached,Fair,Top,718153.4
+2426,2,10,Riverside,Townhouse,Good,High,587576.08
+2631,5,53,Riverside,Townhouse,Fair,Top,561117.91
+882,5,59,Downtown,Condo,Excellent,Average,309698.12
+1506,5,53,Downtown,Detached,Needs renovation,Average,409582.8
+2827,4,24,Downtown,Detached,Needs renovation,Average,615729.22
+3014,1,1,Riverside,Detached,Good,High,709812.88
+1862,3,71,Riverside,Townhouse,Excellent,Low,435906.97
+2934,3,26,Riverside,Apartment,Fair,Top,589804.43
+3041,5,65,Suburb,Condo,Needs renovation,Low,541647.7
+1724,2,16,Downtown,Condo,Excellent,Average,425074.12
+3205,2,13,Hillcrest,Detached,Fair,Average,678559.4
+1436,1,63,Hillcrest,Townhouse,Needs renovation,High,310673.07
+1294,5,76,Downtown,Townhouse,Good,High,378438.91
+2579,4,69,Riverside,Apartment,Fair,Top,517508.05
+2447,1,60,Downtown,Detached,Excellent,Top,629621.53
+1005,3,19,Riverside,Condo,Fair,Low,233297.69
+3015,3,73,Riverside,Apartment,Good,Low,568314.46
+1179,3,54,Downtown,Detached,Good,Top,406040.46
+2935,5,13,Downtown,Apartment,Needs renovation,Average,588415.81
+621,1,10,Riverside,Apartment,Fair,Low,135788.41
+2911,2,70,Suburb,Apartment,Needs renovation,Top,497173.3
+2882,1,22,Riverside,Condo,Good,High,576319.92
+2863,2,62,Hillcrest,Apartment,Excellent,Low,560528.61
+2528,5,11,Riverside,Detached,Excellent,Top,739345.16
+1968,5,22,Hillcrest,Townhouse,Fair,High,504058.08
+2645,1,22,Downtown,Condo,Fair,High,530210.29
+1403,4,22,Suburb,Apartment,Good,Top,327231.14
+2864,2,54,Hillcrest,Condo,Good,Average,588115.9
+2211,1,74,Downtown,Apartment,Excellent,Average,507409.66
+1931,2,73,Hillcrest,Detached,Needs renovation,High,396211.05
+2066,1,60,Riverside,Condo,Needs renovation,Low,367554.99
+2249,3,16,Riverside,Condo,Fair,Low,470218.27
+708,5,77,Suburb,Apartment,Fair,Top,179921.26
+1005,3,43,Suburb,Apartment,Fair,Low,139806.99
+1312,4,44,Downtown,Apartment,Excellent,High,412998.07
+932,3,56,Hillcrest,Apartment,Needs renovation,Average,164986.7
+1875,1,62,Suburb,Townhouse,Excellent,Low,405277.31
+2539,1,77,Hillcrest,Detached,Good,High,539365.75
+2498,2,47,Riverside,Detached,Good,Top,600766.23
+1966,2,49,Suburb,Condo,Good,Average,402580.07
+3080,5,60,Riverside,Detached,Needs renovation,Low,601549.17
+2239,5,20,Hillcrest,Townhouse,Good,Low,555133.63
+829,5,24,Hillcrest,Apartment,Needs renovation,Low,185960.07
+2819,4,50,Hillcrest,Apartment,Good,Top,619193.51
+2266,3,5,Suburb,Townhouse,Good,Average,554517.08
+2441,4,25,Hillcrest,Condo,Good,Average,591103.82
+2240,3,58,Riverside,Apartment,Fair,Low,387978.38
+2205,4,79,Riverside,Detached,Fair,Average,478011.11
+862,4,42,Hillcrest,Townhouse,Fair,Top,266793.03
+2222,4,32,Downtown,Townhouse,Needs renovation,Average,449542.88
+2906,4,35,Suburb,Detached,Good,High,685425.24
+1481,1,55,Downtown,Detached,Needs renovation,Low,256477.51
+2348,4,44,Suburb,Detached,Fair,Low,504211.4
+689,2,1,Riverside,Condo,Good,High,245801.94
+1608,4,43,Riverside,Detached,Needs renovation,Low,338451.33
+1866,3,32,Riverside,Townhouse,Excellent,Average,483323.78
+3450,5,56,Riverside,Townhouse,Fair,Average,710129.97
+1222,2,70,Riverside,Detached,Needs renovation,Low,205301.42
+1402,5,77,Riverside,Apartment,Good,High,351003.14
+1785,5,49,Suburb,Condo,Good,Top,440034.26
+3479,2,29,Hillcrest,Apartment,Good,Low,662718.63
+3075,3,35,Suburb,Condo,Excellent,Top,683753.14
+700,3,14,Suburb,Condo,Fair,High,228931.98
+1278,4,75,Hillcrest,Detached,Excellent,High,442454.87
+2983,4,68,Hillcrest,Detached,Fair,Low,631673.71
+769,5,69,Downtown,Condo,Good,Top,256561.41
+3082,2,26,Suburb,Condo,Needs renovation,Low,547625.17
+1416,3,26,Downtown,Townhouse,Good,Top,453751.52
+3262,3,69,Downtown,Detached,Fair,High,714202.7
+1451,5,44,Hillcrest,Detached,Good,Average,441203.86
+1859,2,57,Downtown,Apartment,Excellent,Low,426401.58
+2520,3,39,Hillcrest,Apartment,Excellent,High,587689.69
+966,1,35,Hillcrest,Townhouse,Excellent,Low,269170.81
+2215,5,51,Hillcrest,Condo,Needs renovation,High,420351.61
+2065,2,65,Suburb,Apartment,Needs renovation,Top,365691.04
+2874,2,27,Hillcrest,Apartment,Excellent,Average,636671.32
+3489,3,65,Downtown,Condo,Fair,Low,679459.4
+2527,3,19,Hillcrest,Condo,Needs renovation,Low,460321.41
+1787,5,32,Downtown,Townhouse,Fair,Low,443985.42
+1778,3,73,Riverside,Apartment,Excellent,Low,426703.63
+1812,3,77,Downtown,Townhouse,Fair,Low,369821.25
+2961,1,74,Riverside,Townhouse,Needs renovation,High,531838.37
+1531,1,25,Suburb,Condo,Good,Average,332805.06
+1084,2,68,Riverside,Apartment,Needs renovation,Top,253728.43
+1569,5,75,Hillcrest,Townhouse,Fair,Top,369328.81
+665,5,79,Suburb,Townhouse,Needs renovation,Top,163680.17
+907,4,1,Suburb,Condo,Good,High,270368.56
+861,4,60,Hillcrest,Condo,Fair,Average,200304.88
+2838,2,80,Riverside,Townhouse,Excellent,Top,631600.24
+2695,1,61,Riverside,Condo,Fair,Low,510883.08
+2621,1,18,Hillcrest,Condo,Needs renovation,Average,547604.77
+1939,2,61,Suburb,Condo,Needs renovation,Average,324323.55
+2680,2,8,Suburb,Condo,Needs renovation,High,504785.13
+1067,1,38,Riverside,Townhouse,Fair,High,317178.47
+3212,2,50,Downtown,Condo,Needs renovation,Top,631471.14
+2053,1,36,Downtown,Condo,Fair,Top,449861.6
+3321,4,56,Downtown,Townhouse,Excellent,Average,706006.42
+1041,5,19,Downtown,Condo,Excellent,Top,445182.29
+2042,4,49,Suburb,Apartment,Good,Low,425666.14
+2620,3,52,Downtown,Detached,Excellent,Top,741245.14
+2037,3,51,Suburb,Apartment,Excellent,Low,382021.92
+1894,2,23,Hillcrest,Townhouse,Good,Top,535674.27
+1082,1,24,Hillcrest,Condo,Excellent,Average,316913.39
+1705,3,20,Riverside,Apartment,Needs renovation,Top,390052.51
+1292,3,37,Downtown,Apartment,Excellent,Low,304065.57
+1474,1,47,Hillcrest,Detached,Fair,Average,376722.05
+2583,3,29,Downtown,Condo,Good,Top,644502.92
+2428,2,33,Suburb,Condo,Excellent,Low,505367.25
+2361,1,23,Suburb,Townhouse,Fair,Average,472407.82
+1649,4,17,Downtown,Apartment,Needs renovation,Low,325382.62
+3384,3,53,Suburb,Townhouse,Fair,Average,622934.0
+854,4,66,Downtown,Condo,Fair,Average,205733.88
+1593,4,23,Downtown,Townhouse,Excellent,High,442721.8
+942,5,69,Hillcrest,Apartment,Excellent,Average,304003.96
+1583,5,46,Hillcrest,Detached,Good,Low,458329.84
+3390,4,13,Riverside,Apartment,Excellent,Low,713966.4
+1662,5,29,Hillcrest,Townhouse,Fair,Top,461765.08
+3235,3,0,Hillcrest,Townhouse,Fair,Top,731661.49
+2036,5,3,Hillcrest,Condo,Excellent,Low,546986.85
+2629,4,27,Downtown,Apartment,Good,Low,561230.57
+1926,4,36,Riverside,Condo,Good,Low,410194.37
+1371,5,64,Suburb,Detached,Fair,Top,380481.87
+2817,3,10,Hillcrest,Detached,Good,High,692463.24
+3411,4,67,Hillcrest,Detached,Excellent,Top,862232.72
+1364,2,18,Riverside,Apartment,Fair,Average,289477.75
+2859,5,11,Downtown,Townhouse,Needs renovation,High,621568.05
+1357,4,56,Hillcrest,Apartment,Needs renovation,Low,277533.52
+2679,4,62,Riverside,Townhouse,Needs renovation,High,545190.0
+2888,3,48,Riverside,Condo,Fair,High,600811.82
+1903,5,9,Hillcrest,Townhouse,Good,Average,539205.02
+2737,1,9,Suburb,Townhouse,Excellent,High,605240.09
+1389,1,31,Riverside,Detached,Needs renovation,High,310938.67
+829,3,36,Downtown,Condo,Excellent,Average,288533.75
+879,4,80,Riverside,Condo,Good,Low,171951.34
+1896,5,23,Hillcrest,Townhouse,Needs renovation,Low,408990.25
+3218,3,15,Riverside,Apartment,Fair,Top,710149.49
+970,4,76,Suburb,Apartment,Fair,Average,170133.45
+1922,3,12,Riverside,Townhouse,Excellent,Average,467508.47
+2642,5,2,Hillcrest,Detached,Excellent,High,684864.01
+1187,4,34,Hillcrest,Townhouse,Excellent,Average,417679.4
+2693,3,32,Suburb,Detached,Good,Average,589682.02
+1487,5,50,Hillcrest,Apartment,Fair,High,336474.74
+2945,1,71,Suburb,Condo,Fair,High,516350.21
+2280,5,75,Riverside,Townhouse,Excellent,High,515967.31
+2186,1,23,Suburb,Condo,Needs renovation,Low,400357.38
+1112,2,79,Hillcrest,Apartment,Fair,Average,193233.68
+1943,5,51,Hillcrest,Apartment,Needs renovation,Average,418025.04
+3085,4,5,Downtown,Detached,Fair,High,735091.29
+656,5,76,Suburb,Townhouse,Fair,Low,170418.3
+2800,4,11,Downtown,Condo,Needs renovation,Low,578517.36
+2029,4,47,Suburb,Condo,Fair,Top,457250.82
+2687,2,64,Suburb,Apartment,Excellent,High,563037.33
+2524,1,20,Riverside,Detached,Good,Top,628902.28
+1853,1,21,Hillcrest,Apartment,Excellent,Average,450338.36
+1495,2,38,Hillcrest,Detached,Excellent,Top,463078.73
+2419,1,71,Downtown,Apartment,Excellent,Average,556405.87
+1006,3,18,Downtown,Condo,Fair,High,273206.58
+2294,4,53,Downtown,Condo,Excellent,Low,538327.69
+874,5,36,Hillcrest,Detached,Excellent,Top,395292.15
+2485,3,9,Suburb,Apartment,Excellent,Average,560261.02
+2423,5,57,Suburb,Condo,Fair,Top,499103.18
+844,5,67,Hillcrest,Condo,Needs renovation,Average,194488.66
+2797,5,46,Hillcrest,Condo,Good,Top,657838.94
+1806,3,14,Downtown,Apartment,Excellent,Average,433931.19
+2882,2,12,Downtown,Detached,Excellent,Low,697198.81
+720,5,34,Riverside,Condo,Good,Low,201485.87
+1120,2,41,Riverside,Condo,Needs renovation,High,185340.36
+2033,3,44,Suburb,Condo,Fair,Low,375761.83
+1146,1,19,Downtown,Detached,Good,Average,363377.08
+1556,4,40,Riverside,Condo,Good,High,410247.45
+2516,4,23,Downtown,Condo,Fair,Average,569359.27
+1019,1,55,Downtown,Condo,Fair,Low,157605.27
+2566,2,64,Downtown,Condo,Needs renovation,High,459254.58
+899,3,52,Downtown,Apartment,Fair,High,280358.04
+1108,3,0,Suburb,Townhouse,Good,High,304259.78
+2304,5,80,Riverside,Apartment,Needs renovation,Top,462991.03
+2901,2,1,Riverside,Apartment,Excellent,Low,613106.56
+1094,5,80,Riverside,Apartment,Needs renovation,Average,191911.82
+1470,3,2,Suburb,Condo,Good,Low,327968.64
+3283,5,41,Hillcrest,Detached,Fair,Top,773078.53
+3471,2,8,Suburb,Townhouse,Excellent,High,769999.35
+2285,1,7,Suburb,Detached,Excellent,Low,520792.76
+1896,1,55,Suburb,Condo,Good,High,357525.7
+1606,2,58,Suburb,Detached,Good,Low,352574.35
+2376,5,9,Downtown,Apartment,Good,Average,544262.03
+2314,1,79,Hillcrest,Townhouse,Good,High,503107.03
+1455,2,25,Downtown,Detached,Needs renovation,High,434062.12
+666,1,25,Riverside,Townhouse,Fair,Top,248134.25
+1039,5,24,Suburb,Detached,Needs renovation,High,298378.7
+3380,4,37,Riverside,Condo,Fair,Top,710959.82
+1813,4,14,Downtown,Apartment,Good,High,428271.18
+1999,4,34,Hillcrest,Detached,Needs renovation,Low,404162.84
+1955,4,17,Downtown,Apartment,Needs renovation,Low,431669.82
+2870,4,4,Downtown,Detached,Excellent,Top,761256.1
+788,1,29,Hillcrest,Townhouse,Fair,Low,175258.7
+839,5,54,Suburb,Detached,Needs renovation,Average,193278.74
+1400,4,61,Downtown,Condo,Good,Low,313548.84
+2011,4,28,Hillcrest,Detached,Good,Average,494110.78
+2546,2,26,Hillcrest,Apartment,Excellent,High,592618.15
+2023,5,63,Downtown,Condo,Excellent,Low,470151.76
+1879,2,55,Riverside,Apartment,Excellent,Average,394194.54
+3320,1,67,Riverside,Detached,Good,Top,694770.22
+1067,5,73,Downtown,Townhouse,Fair,Low,274419.01
+2258,2,66,Downtown,Detached,Excellent,Low,530236.86
+2173,1,75,Downtown,Detached,Fair,Average,446175.7
+1973,4,33,Downtown,Condo,Fair,Top,503363.65
+2942,2,31,Riverside,Apartment,Excellent,Average,622109.01
+1374,5,26,Riverside,Detached,Excellent,High,451963.66
+3366,3,19,Downtown,Condo,Fair,Low,696541.26
+1561,1,60,Riverside,Apartment,Good,High,345684.95
+2181,5,57,Downtown,Detached,Excellent,Low,562603.16
+2110,3,64,Hillcrest,Detached,Excellent,High,550215.19
+3065,2,13,Downtown,Condo,Needs renovation,Low,574455.24
+1873,4,39,Hillcrest,Detached,Good,Top,508522.92
+1425,3,17,Suburb,Apartment,Needs renovation,Average,276428.69
+662,1,72,Hillcrest,Apartment,Excellent,Low,177483.55
+1655,4,21,Suburb,Condo,Needs renovation,Average,333382.46
+2997,3,11,Riverside,Townhouse,Excellent,Low,687581.36
+628,4,46,Suburb,Apartment,Needs renovation,Low,85795.08
+3199,5,71,Riverside,Apartment,Fair,High,644330.3
+2174,4,74,Downtown,Townhouse,Needs renovation,Average,456097.72
+1006,4,7,Riverside,Detached,Excellent,Average,400560.7
+1476,2,26,Riverside,Townhouse,Fair,Top,368760.55
+2207,2,12,Downtown,Detached,Good,Low,580134.82
+1515,3,24,Downtown,Detached,Needs renovation,Average,377811.52
+914,5,43,Hillcrest,Townhouse,Fair,Low,266629.4
+2532,3,22,Suburb,Townhouse,Excellent,Average,584012.2
+2550,2,5,Riverside,Detached,Excellent,Average,639675.17
+944,4,41,Hillcrest,Condo,Needs renovation,Low,182626.2
+1415,5,4,Downtown,Apartment,Fair,Low,373633.77
+1307,5,18,Riverside,Detached,Fair,Top,480192.36
+2512,2,0,Hillcrest,Condo,Good,Low,551790.12
+2718,4,7,Suburb,Detached,Good,Top,672714.87
+2709,3,35,Riverside,Condo,Needs renovation,Top,540964.87
+3323,3,68,Riverside,Detached,Excellent,Average,715739.5
+2829,2,62,Downtown,Apartment,Needs renovation,Average,546031.24
+1530,1,8,Downtown,Townhouse,Fair,Top,393375.72
+912,2,2,Downtown,Condo,Excellent,Top,354507.99
+2383,3,27,Hillcrest,Condo,Good,Low,485952.68
+3257,5,52,Suburb,Condo,Fair,Top,645519.71
+3428,5,60,Riverside,Detached,Excellent,Top,775330.0
+1267,1,66,Hillcrest,Condo,Fair,Low,246455.12
+1285,4,27,Downtown,Detached,Good,Low,459992.43
+708,1,13,Downtown,Condo,Needs renovation,High,183573.03
+1009,4,2,Riverside,Apartment,Needs renovation,Low,176151.05
+2209,2,11,Hillcrest,Detached,Fair,High,559219.99
+2186,3,5,Suburb,Apartment,Good,Low,436806.88
+1676,4,69,Hillcrest,Condo,Excellent,High,470063.67
+1499,3,21,Downtown,Detached,Fair,Low,379869.27
+3007,5,66,Hillcrest,Detached,Excellent,Low,681064.61
+1934,3,44,Downtown,Detached,Good,Low,475071.06
+2944,5,43,Downtown,Condo,Needs renovation,Low,600164.42
+3394,4,36,Suburb,Detached,Good,High,740834.48
+1520,2,66,Downtown,Condo,Good,Low,320781.88
+1188,4,3,Hillcrest,Townhouse,Fair,Top,374169.21
+3364,3,7,Hillcrest,Townhouse,Fair,High,703423.62
+2441,3,34,Suburb,Apartment,Fair,Average,464705.79
+1443,1,31,Riverside,Condo,Good,Top,324171.84
+2404,1,44,Downtown,Condo,Good,High,524016.96
+2094,3,59,Suburb,Condo,Fair,High,423804.63
+3226,1,47,Suburb,Condo,Fair,Low,567956.21
+1342,5,20,Hillcrest,Townhouse,Fair,High,398318.01
+3476,5,26,Suburb,Apartment,Fair,High,690653.86
+3315,4,60,Downtown,Apartment,Fair,Top,719943.65
+1124,4,16,Downtown,Detached,Fair,Average,374037.48
+1077,3,40,Hillcrest,Condo,Good,High,325013.53
+2146,1,43,Downtown,Townhouse,Needs renovation,Average,442768.64
+730,2,60,Hillcrest,Townhouse,Good,Low,220160.59
+1466,3,57,Downtown,Townhouse,Needs renovation,Low,282593.41
+1862,5,37,Suburb,Condo,Fair,Top,393262.53
+3412,2,25,Hillcrest,Condo,Excellent,High,776169.05
+3478,3,29,Riverside,Detached,Excellent,Average,804592.23
+1039,2,33,Downtown,Detached,Good,High,378581.8
+3186,1,17,Hillcrest,Condo,Good,Low,631771.97
+863,1,50,Downtown,Townhouse,Needs renovation,Low,144679.22
+2771,2,16,Suburb,Detached,Fair,High,604877.51
+3053,1,52,Hillcrest,Apartment,Good,High,617960.83
+3184,1,60,Suburb,Detached,Excellent,Top,653975.96
+1248,2,77,Downtown,Condo,Good,Top,338717.7
+3191,2,9,Hillcrest,Detached,Excellent,Average,713969.43
+936,3,61,Downtown,Townhouse,Fair,Top,255948.59
+2105,1,6,Suburb,Detached,Needs renovation,Average,454292.03
+1962,2,27,Suburb,Apartment,Needs renovation,Top,418481.98
+1516,3,14,Riverside,Apartment,Good,Low,320888.59
+664,5,13,Riverside,Detached,Good,Low,269585.21
+2839,4,14,Downtown,Townhouse,Fair,Low,622485.56
+1573,5,3,Hillcrest,Townhouse,Excellent,Top,569970.67
+2519,2,66,Downtown,Apartment,Good,Low,485698.28
+1790,3,4,Riverside,Apartment,Fair,Top,417677.9
+1683,3,32,Suburb,Detached,Needs renovation,High,403858.14
+3171,5,56,Suburb,Condo,Good,Low,616010.27
+874,5,80,Suburb,Townhouse,Good,Top,278375.04
+2736,5,69,Suburb,Condo,Needs renovation,Low,433451.43
+2766,4,11,Suburb,Condo,Fair,Low,541699.18
+1702,3,80,Hillcrest,Apartment,Fair,High,298870.08
+1361,3,52,Riverside,Detached,Good,Average,332794.16
+615,5,14,Hillcrest,Detached,Needs renovation,Average,254080.03
+3317,2,36,Hillcrest,Apartment,Excellent,Low,687412.37
+3349,2,74,Hillcrest,Condo,Fair,High,637242.36
+1299,5,31,Hillcrest,Townhouse,Fair,Low,312201.26
+692,2,14,Hillcrest,Condo,Needs renovation,Low,150443.6
+956,2,70,Downtown,Townhouse,Excellent,High,315607.83
+796,3,77,Hillcrest,Condo,Needs renovation,Average,169552.91
+3011,2,79,Suburb,Apartment,Excellent,High,524251.33
+3187,5,77,Riverside,Condo,Fair,Low,578565.97
+1044,5,70,Suburb,Townhouse,Excellent,High,313897.41
+2766,2,36,Riverside,Apartment,Needs renovation,Top,532008.42
+1120,3,15,Suburb,Detached,Needs renovation,Average,269184.41
+1665,5,49,Hillcrest,Apartment,Excellent,Average,437288.51
+2338,4,17,Downtown,Apartment,Excellent,High,590918.3
+2688,2,38,Riverside,Townhouse,Good,High,580468.67
+3137,3,53,Hillcrest,Townhouse,Needs renovation,Low,581822.46
+729,4,76,Riverside,Condo,Excellent,High,274538.56
+1169,4,23,Hillcrest,Condo,Fair,Low,269419.8
+1413,1,20,Downtown,Apartment,Excellent,High,391769.83
+1500,2,59,Suburb,Townhouse,Excellent,Top,390483.56
+3495,5,0,Hillcrest,Condo,Excellent,High,878108.77
+2855,2,45,Hillcrest,Apartment,Good,Top,614892.29
+1529,2,60,Downtown,Condo,Good,Average,379190.17
+3419,2,44,Hillcrest,Detached,Good,Top,810619.49
+2048,1,31,Riverside,Condo,Needs renovation,Top,411146.14
+2052,1,67,Riverside,Detached,Fair,Top,445792.03
+1858,2,30,Riverside,Condo,Good,High,428213.66
+1017,5,57,Suburb,Apartment,Excellent,High,280364.42
+3310,1,37,Suburb,Condo,Good,High,675856.0
+640,2,2,Riverside,Condo,Good,Top,268175.25
+1105,1,42,Downtown,Apartment,Needs renovation,Top,248982.24
+1266,3,4,Hillcrest,Townhouse,Fair,Average,312149.41
+1410,2,75,Downtown,Condo,Good,Low,281112.75
+982,4,48,Downtown,Townhouse,Excellent,Low,375146.17
+652,3,30,Suburb,Condo,Fair,Low,131914.36
+2565,4,39,Riverside,Condo,Needs renovation,Low,460230.7
+3411,4,50,Suburb,Condo,Fair,Low,662757.48
+953,3,21,Hillcrest,Apartment,Needs renovation,Low,200685.21
+1460,5,23,Downtown,Townhouse,Good,Top,481553.87
+2068,3,33,Riverside,Apartment,Good,Low,430088.82
+3290,5,20,Suburb,Townhouse,Excellent,High,751233.17
+2614,5,61,Hillcrest,Detached,Excellent,Average,641380.34
+2822,3,8,Suburb,Detached,Needs renovation,Low,522191.55
+2285,4,66,Riverside,Condo,Needs renovation,High,437701.81
+1809,2,28,Suburb,Condo,Fair,Top,396820.83
+1179,5,45,Hillcrest,Detached,Needs renovation,Top,392981.58
+3107,4,12,Riverside,Condo,Excellent,Top,753609.98
+2932,5,31,Hillcrest,Condo,Needs renovation,High,556505.57
+672,2,61,Hillcrest,Detached,Needs renovation,High,182710.36
+2675,4,21,Riverside,Detached,Excellent,Low,719087.6
+844,3,10,Downtown,Detached,Excellent,Top,420579.16
+2743,1,42,Hillcrest,Apartment,Needs renovation,High,487667.78
+2996,1,13,Downtown,Detached,Fair,Average,669357.66
+980,3,25,Riverside,Apartment,Good,Average,241349.66
+1858,2,36,Downtown,Townhouse,Good,High,437194.81
+959,1,45,Suburb,Detached,Excellent,Low,250410.77
+2245,3,51,Riverside,Townhouse,Fair,Top,501488.16
+3290,4,54,Suburb,Detached,Needs renovation,Average,579796.11
+834,2,68,Hillcrest,Condo,Fair,Low,134191.02
+1753,5,5,Hillcrest,Condo,Good,Average,471298.39
+3423,4,29,Hillcrest,Condo,Good,Top,767835.67
+1473,3,0,Downtown,Condo,Good,Average,421010.28
+983,5,0,Riverside,Townhouse,Excellent,High,356573.29
+2017,3,17,Downtown,Condo,Excellent,Top,581612.84
+2074,1,48,Hillcrest,Townhouse,Fair,Low,377526.02
+2522,1,72,Suburb,Condo,Fair,Top,507228.36
+1510,5,62,Riverside,Condo,Good,Average,318106.04
+3372,5,52,Suburb,Apartment,Fair,High,622846.14
+2111,4,63,Suburb,Townhouse,Fair,Low,406714.27
+1430,1,13,Riverside,Detached,Needs renovation,Low,344305.83
+3385,2,68,Riverside,Detached,Fair,Top,709976.08
+3282,1,72,Downtown,Condo,Good,Top,702031.45
+2048,1,7,Riverside,Condo,Excellent,Top,529778.42
+672,2,38,Riverside,Townhouse,Excellent,High,235100.04
+2331,3,67,Hillcrest,Townhouse,Fair,Average,463026.54
+2210,1,38,Hillcrest,Apartment,Needs renovation,Low,350302.26
+1029,5,68,Hillcrest,Townhouse,Needs renovation,Average,202052.25
+2439,3,75,Downtown,Apartment,Fair,High,497563.72
+3039,2,38,Hillcrest,Apartment,Good,Average,593740.55
+907,3,4,Riverside,Townhouse,Excellent,Average,333648.85
+2698,4,27,Riverside,Apartment,Excellent,Low,561794.43
+1007,2,17,Hillcrest,Condo,Needs renovation,Average,232369.58
+2772,1,38,Hillcrest,Townhouse,Good,Low,564542.94
+1815,1,47,Downtown,Townhouse,Fair,Low,406565.39
+618,5,37,Riverside,Condo,Needs renovation,Low,151032.97
+3403,1,15,Suburb,Apartment,Good,High,706934.57
+1081,4,24,Suburb,Detached,Needs renovation,Average,237088.83
+2329,2,55,Riverside,Detached,Fair,Low,470123.58
+1126,4,2,Suburb,Detached,Good,High,344352.82
+3306,1,17,Hillcrest,Townhouse,Fair,Low,646439.87
+2741,5,72,Downtown,Condo,Good,Low,577027.39
+2933,4,8,Suburb,Detached,Fair,Low,600593.54
+1853,3,33,Suburb,Condo,Excellent,Average,399452.43
+1955,2,16,Hillcrest,Apartment,Needs renovation,Top,386162.07
+2440,5,8,Riverside,Detached,Needs renovation,Low,478506.3
+2876,2,34,Downtown,Condo,Good,Average,594671.34
+3057,3,42,Suburb,Detached,Fair,Low,614147.35
+651,2,14,Suburb,Condo,Good,Average,148617.54
+2524,2,6,Riverside,Detached,Needs renovation,High,518716.93
+916,3,10,Hillcrest,Townhouse,Good,Average,351652.46
+1435,1,52,Hillcrest,Condo,Excellent,High,357587.6
+3006,1,69,Downtown,Condo,Needs renovation,Top,584006.15
+1326,2,14,Hillcrest,Detached,Fair,Top,411137.93
+2911,1,25,Downtown,Apartment,Excellent,High,675043.15
+1943,3,27,Riverside,Condo,Good,High,428382.14
+1274,5,29,Downtown,Condo,Needs renovation,Top,342443.51
+1569,1,19,Riverside,Townhouse,Needs renovation,Top,311864.32
+2139,1,4,Hillcrest,Condo,Excellent,Average,584577.95
+2819,1,42,Riverside,Townhouse,Excellent,Low,556748.12
+2358,3,28,Suburb,Condo,Fair,Low,419043.99
+3307,2,27,Downtown,Apartment,Fair,Top,668944.98
+3117,3,21,Suburb,Apartment,Excellent,High,635743.49
+2785,1,75,Riverside,Townhouse,Needs renovation,Average,514614.85
+2349,2,49,Suburb,Condo,Needs renovation,Average,458281.2
+1440,3,33,Hillcrest,Condo,Excellent,Average,383606.27
+1796,3,16,Suburb,Townhouse,Needs renovation,Top,361869.42
+944,3,64,Downtown,Condo,Excellent,High,252396.86
+1685,4,71,Riverside,Condo,Fair,Top,371297.28
+3287,3,2,Downtown,Apartment,Excellent,Average,742950.86
+1835,5,75,Riverside,Condo,Needs renovation,Average,326517.6
+929,3,56,Downtown,Townhouse,Excellent,Low,298354.38
+2491,2,8,Suburb,Townhouse,Needs renovation,Top,525059.33
+3392,2,61,Riverside,Detached,Needs renovation,High,667737.08
+3116,2,8,Downtown,Detached,Good,High,739776.88
+1395,3,4,Downtown,Apartment,Good,Average,350959.45
+1916,2,9,Hillcrest,Condo,Excellent,Average,507425.83
+2140,5,37,Hillcrest,Condo,Needs renovation,Top,487212.84
+1318,3,50,Hillcrest,Townhouse,Needs renovation,Average,300448.94
+1379,5,32,Downtown,Condo,Good,High,429171.89
+1286,4,9,Riverside,Detached,Excellent,Low,375835.95
+3485,2,16,Hillcrest,Condo,Fair,Average,666044.44
+2764,2,69,Suburb,Townhouse,Excellent,Top,585531.48
+3039,4,77,Downtown,Apartment,Excellent,Low,609313.36
+2968,2,61,Downtown,Detached,Excellent,Low,687221.29
+3382,2,8,Riverside,Detached,Good,Top,799342.74
+905,5,66,Hillcrest,Detached,Good,Average,330979.6
+3157,3,56,Downtown,Condo,Good,Average,673772.17
+793,1,42,Hillcrest,Apartment,Good,High,227156.24
+1979,3,11,Suburb,Townhouse,Good,Low,472313.24
+2324,3,80,Hillcrest,Condo,Good,Low,479063.18
+1638,5,35,Hillcrest,Detached,Fair,Low,415042.52
+1024,4,3,Riverside,Townhouse,Good,Low,351631.33
+1157,1,17,Hillcrest,Townhouse,Excellent,Low,337839.52
+2992,1,32,Downtown,Detached,Excellent,High,714151.48
+1524,4,5,Riverside,Detached,Good,Average,421874.42
+1500,1,26,Downtown,Condo,Needs renovation,Low,306175.64
+3278,2,37,Downtown,Apartment,Good,Low,691666.26
+1017,1,76,Downtown,Apartment,Fair,Average,185395.31
+3255,1,6,Downtown,Condo,Needs renovation,Top,710197.89
+3271,5,46,Downtown,Townhouse,Needs renovation,Average,618129.62
+2336,1,74,Riverside,Apartment,Good,Low,419493.67
+1080,1,65,Downtown,Apartment,Excellent,Low,256897.63
+1052,5,74,Downtown,Townhouse,Good,Average,289585.14
+1425,1,13,Hillcrest,Detached,Fair,Low,406396.53
+2275,5,64,Downtown,Apartment,Needs renovation,Top,480245.18
+1045,1,79,Downtown,Townhouse,Good,Top,283806.73
+1921,1,26,Downtown,Apartment,Needs renovation,Average,365029.05
+935,1,40,Downtown,Townhouse,Excellent,Top,289229.66
+2167,4,42,Suburb,Detached,Excellent,Average,511263.3
+661,4,39,Hillcrest,Detached,Excellent,Low,311461.0
+2656,3,23,Suburb,Townhouse,Fair,Top,557656.37
+760,2,78,Suburb,Townhouse,Needs renovation,Top,119878.12
+1165,1,77,Downtown,Detached,Fair,Average,300138.14
+1106,3,30,Hillcrest,Townhouse,Excellent,High,406586.36
+3010,2,65,Downtown,Condo,Needs renovation,Low,550224.76
+754,3,32,Suburb,Detached,Excellent,High,281542.07
+1845,4,64,Riverside,Townhouse,Needs renovation,High,371513.22
+2314,5,47,Hillcrest,Detached,Needs renovation,High,509116.25
+2096,3,38,Riverside,Townhouse,Needs renovation,High,409210.67
+2574,1,10,Suburb,Detached,Excellent,High,590209.59
+2929,2,53,Riverside,Apartment,Good,High,578068.64
+1741,5,26,Suburb,Apartment,Fair,Top,374111.98
+3002,3,17,Hillcrest,Apartment,Good,Low,591967.37
+1522,4,15,Suburb,Townhouse,Good,Average,388945.07
+3455,3,79,Riverside,Townhouse,Good,Average,692664.89
+2063,1,8,Riverside,Apartment,Good,High,508659.82
+2735,5,64,Suburb,Apartment,Needs renovation,Low,442991.54
+3138,4,70,Riverside,Detached,Fair,Average,647242.51
+2899,5,2,Downtown,Detached,Good,Top,777837.81
+3069,5,47,Riverside,Townhouse,Needs renovation,Low,583774.06
+2156,2,46,Downtown,Condo,Fair,High,484288.34
+726,2,29,Downtown,Condo,Needs renovation,High,212960.73
+2030,2,54,Riverside,Apartment,Excellent,Average,448985.28
+1126,5,33,Hillcrest,Apartment,Needs renovation,Low,231589.01
+3179,3,35,Hillcrest,Detached,Needs renovation,Low,627781.75
+1286,3,34,Riverside,Condo,Good,Average,287686.15
+1261,5,64,Riverside,Townhouse,Needs renovation,Low,229232.06
+1323,4,51,Downtown,Townhouse,Fair,Low,299689.81
+2464,5,30,Hillcrest,Condo,Fair,Low,498420.71
+2257,5,75,Downtown,Apartment,Needs renovation,Low,424758.1
+3352,1,64,Hillcrest,Townhouse,Excellent,Top,772675.7
+1807,2,75,Hillcrest,Apartment,Good,High,364058.44
+1418,4,59,Suburb,Condo,Needs renovation,Low,237226.04
+742,5,31,Riverside,Detached,Good,High,284807.22
+620,1,62,Hillcrest,Townhouse,Good,Low,160176.95
+1683,2,26,Suburb,Detached,Good,Average,386281.76
+3285,3,21,Suburb,Apartment,Good,Low,653447.39
+2119,4,36,Hillcrest,Apartment,Excellent,Low,480050.3
+3192,1,78,Hillcrest,Condo,Fair,Low,591651.51
+894,4,46,Downtown,Condo,Fair,Average,236376.98
+870,2,31,Hillcrest,Apartment,Good,Average,221459.91
+3017,2,37,Hillcrest,Detached,Excellent,Average,672427.37
+909,3,23,Downtown,Apartment,Good,High,300250.11
+750,3,53,Riverside,Townhouse,Needs renovation,High,200680.46
+1772,4,28,Hillcrest,Townhouse,Fair,High,448593.03
+3282,2,44,Downtown,Townhouse,Good,High,776130.79
+2599,5,29,Riverside,Apartment,Needs renovation,High,562464.69
+887,1,25,Suburb,Condo,Excellent,Average,231471.81
+3028,5,78,Suburb,Townhouse,Excellent,Low,616889.31
+3047,1,28,Hillcrest,Condo,Excellent,Average,677002.42
+2922,4,5,Downtown,Townhouse,Needs renovation,Low,593509.52
+3218,2,30,Riverside,Apartment,Good,Top,715397.21
+1295,2,43,Hillcrest,Apartment,Good,Average,312440.01
+3441,1,7,Suburb,Townhouse,Good,Top,746491.47
+1530,4,24,Downtown,Townhouse,Excellent,Top,513973.84
+2926,1,13,Riverside,Apartment,Fair,Average,605050.75
+2280,4,40,Riverside,Detached,Good,Top,591673.88
+2861,4,58,Suburb,Apartment,Good,Average,552953.99
+2421,5,78,Riverside,Detached,Excellent,Low,603297.99
+2463,4,31,Suburb,Townhouse,Excellent,Low,577628.76
+2387,2,69,Riverside,Detached,Fair,Low,458535.5
+2859,4,17,Suburb,Detached,Excellent,Top,717449.66
+2743,5,63,Downtown,Condo,Needs renovation,Average,546924.52
+990,2,45,Suburb,Detached,Fair,Average,235745.32
+2996,1,61,Hillcrest,Apartment,Good,Average,547465.0
+2155,5,61,Downtown,Condo,Needs renovation,Average,399437.88
+1537,1,43,Riverside,Apartment,Fair,Top,302775.25
+2091,3,20,Suburb,Condo,Good,Top,470261.54
+3405,2,42,Suburb,Detached,Good,Low,668004.4
+3087,1,66,Suburb,Condo,Needs renovation,High,539127.77
+3018,4,78,Suburb,Apartment,Fair,Average,526816.77
+1942,1,75,Suburb,Condo,Needs renovation,Low,278969.87
+2874,4,14,Suburb,Detached,Good,Top,662112.41
+1717,4,48,Downtown,Townhouse,Fair,Low,377318.94
+2590,1,8,Hillcrest,Townhouse,Good,Low,585681.44
+2455,1,54,Riverside,Condo,Good,Low,490173.81
+1324,4,80,Downtown,Condo,Excellent,Average,336205.65
+1373,3,4,Riverside,Townhouse,Needs renovation,High,338581.56
+777,1,53,Riverside,Townhouse,Excellent,Average,289131.2
+1005,5,76,Downtown,Detached,Needs renovation,Low,242060.05
+1857,2,68,Hillcrest,Townhouse,Needs renovation,Low,314730.33
+1986,1,31,Downtown,Detached,Needs renovation,Top,462235.94
+1079,5,8,Riverside,Detached,Needs renovation,Top,349324.43
+1809,1,74,Riverside,Apartment,Excellent,Top,407240.79
+2352,3,74,Hillcrest,Condo,Needs renovation,High,446976.13
+1274,5,46,Suburb,Condo,Good,High,291833.83
+1581,3,79,Hillcrest,Apartment,Fair,Top,315414.24
+1666,3,0,Downtown,Apartment,Needs renovation,High,382146.62
+2065,2,49,Hillcrest,Detached,Fair,Average,452468.3
+1662,1,3,Hillcrest,Condo,Needs renovation,Average,329305.27
+2737,3,75,Riverside,Apartment,Fair,Average,491734.66
+1550,5,55,Suburb,Condo,Good,Low,336025.37
+1858,1,73,Downtown,Condo,Good,Low,397975.34
+1700,5,45,Hillcrest,Apartment,Fair,High,393019.71
+1130,3,6,Hillcrest,Apartment,Excellent,Top,398977.58
+2589,3,2,Riverside,Detached,Good,Low,596679.99
+1283,1,27,Suburb,Detached,Fair,Low,282942.39
+1461,4,60,Riverside,Condo,Fair,Low,301373.26
+2899,1,12,Downtown,Townhouse,Needs renovation,Top,644665.43
+3352,2,69,Suburb,Detached,Excellent,Average,713096.51
+2546,4,19,Suburb,Detached,Excellent,Average,633898.39
+3258,1,40,Hillcrest,Apartment,Fair,Low,594979.56
+3078,3,16,Hillcrest,Detached,Good,Top,761763.48
+1995,3,37,Riverside,Apartment,Good,Average,458387.72
+2834,1,36,Hillcrest,Apartment,Good,Top,598418.14
+1552,2,0,Suburb,Condo,Needs renovation,High,302649.81
+1935,2,45,Suburb,Townhouse,Excellent,Low,426335.78
+2153,4,63,Suburb,Apartment,Excellent,Top,504221.99
+3386,5,75,Hillcrest,Condo,Excellent,High,731377.34
+3061,5,26,Suburb,Condo,Excellent,High,695710.94
+2019,1,71,Downtown,Condo,Excellent,Low,434170.03
+2493,1,71,Downtown,Detached,Good,Top,531458.0
+1187,1,80,Riverside,Condo,Needs renovation,Top,208170.15
+2933,3,30,Suburb,Apartment,Fair,Average,543007.05
+2204,1,68,Suburb,Apartment,Needs renovation,Low,308512.68
+2145,2,45,Riverside,Apartment,Needs renovation,Top,449997.86
+2822,5,4,Suburb,Apartment,Excellent,Top,648965.04
+2436,5,21,Hillcrest,Townhouse,Excellent,High,623964.44
+810,5,54,Riverside,Condo,Good,High,196895.11
+1435,2,13,Riverside,Condo,Good,Low,328577.08
+1112,4,35,Suburb,Detached,Needs renovation,Low,226768.91
+2731,4,62,Riverside,Townhouse,Needs renovation,Top,546030.57
+701,1,12,Hillcrest,Apartment,Excellent,Average,270071.93
+1187,3,40,Hillcrest,Condo,Fair,Average,300175.44
+2333,3,17,Suburb,Condo,Good,High,522586.42
+2615,2,43,Riverside,Detached,Fair,Low,521734.67
+2060,4,19,Suburb,Condo,Needs renovation,Low,407354.74
+3096,4,78,Downtown,Apartment,Excellent,Low,644586.05
+3265,3,6,Riverside,Townhouse,Excellent,Average,727843.25
+983,4,78,Downtown,Condo,Good,Average,221833.78
+3363,4,64,Downtown,Apartment,Fair,Low,629707.14
+2382,3,69,Downtown,Townhouse,Good,Average,546526.09
+2445,2,68,Suburb,Apartment,Excellent,Average,534813.47
+875,4,15,Downtown,Detached,Good,High,363540.26
+2404,4,75,Suburb,Detached,Fair,High,479086.11
+2705,5,48,Riverside,Condo,Fair,Top,564075.87
+2284,1,77,Riverside,Townhouse,Good,Top,507618.87
+845,3,71,Hillcrest,Townhouse,Fair,Average,160084.6
+2117,5,46,Suburb,Townhouse,Good,Top,528418.63
+3315,3,30,Suburb,Apartment,Needs renovation,High,626142.79
+2698,5,9,Suburb,Condo,Needs renovation,Low,528446.99
+998,1,8,Downtown,Apartment,Excellent,Average,303948.46
+3384,1,31,Downtown,Townhouse,Fair,High,717343.52
+3381,4,65,Suburb,Apartment,Fair,Top,652353.46
+1091,2,40,Hillcrest,Townhouse,Good,Average,279926.9
+2923,3,39,Downtown,Townhouse,Fair,Low,648300.31
+1779,3,19,Downtown,Detached,Excellent,Low,495328.02
+2322,3,45,Hillcrest,Condo,Needs renovation,Low,452853.81
+1891,5,51,Hillcrest,Apartment,Excellent,High,429014.64
+2870,1,79,Downtown,Townhouse,Needs renovation,High,569411.77
+3491,4,59,Riverside,Apartment,Fair,Average,694999.09
+2906,5,49,Suburb,Apartment,Good,High,604725.84
+3301,4,73,Downtown,Detached,Excellent,Top,810449.28
+3344,2,34,Riverside,Detached,Needs renovation,Top,709282.88
+861,1,75,Riverside,Townhouse,Good,Low,168410.41
+1335,4,29,Suburb,Detached,Needs renovation,High,330878.06
+2694,3,10,Riverside,Apartment,Needs renovation,Top,536704.24
+2311,1,33,Riverside,Apartment,Excellent,Top,523061.08
+745,2,10,Riverside,Condo,Good,Average,262273.58
+875,5,9,Hillcrest,Apartment,Fair,Average,283766.44
+2110,2,71,Downtown,Detached,Good,Top,512240.61
+2387,1,64,Downtown,Apartment,Fair,Low,410720.59
+1086,4,17,Downtown,Townhouse,Fair,High,322040.08
+1096,1,67,Hillcrest,Detached,Fair,Low,257295.99
+975,5,5,Hillcrest,Townhouse,Fair,Top,326000.38
+2238,5,23,Suburb,Apartment,Excellent,Low,511057.82
+622,5,57,Downtown,Condo,Fair,Low,199331.17
+2260,5,24,Hillcrest,Townhouse,Fair,Average,522993.86
+1980,2,59,Riverside,Detached,Good,Low,462551.59
+1951,2,70,Hillcrest,Condo,Excellent,Average,434572.25
+2570,2,5,Riverside,Condo,Fair,Average,526753.61
+2116,3,1,Hillcrest,Detached,Excellent,Average,561548.84
+2711,5,76,Hillcrest,Detached,Fair,High,630009.43
+2816,4,42,Downtown,Condo,Good,High,627916.99
+3269,4,41,Suburb,Apartment,Excellent,Top,723264.3
+2918,5,37,Riverside,Townhouse,Fair,Average,615157.1
+2101,4,35,Riverside,Detached,Needs renovation,High,448360.42
+2027,2,55,Riverside,Detached,Good,High,469132.42
+1283,3,46,Suburb,Condo,Needs renovation,Low,240111.81
+2339,3,13,Riverside,Apartment,Fair,High,505361.44
+1003,1,50,Suburb,Townhouse,Excellent,Top,267311.24
+3301,4,54,Suburb,Detached,Fair,Average,666213.21
+3051,4,9,Hillcrest,Detached,Good,Low,710427.15
+947,4,30,Hillcrest,Apartment,Good,Average,362811.16
+2880,3,64,Downtown,Condo,Needs renovation,Average,548928.1
+939,4,50,Hillcrest,Condo,Fair,High,247504.38
+2692,5,11,Downtown,Apartment,Good,Top,705160.7
+854,3,3,Suburb,Detached,Needs renovation,High,195994.1
+2016,3,47,Riverside,Apartment,Fair,Low,378938.0
+2508,1,37,Suburb,Townhouse,Fair,Average,520000.71
+2714,4,77,Suburb,Detached,Excellent,High,614315.02
+1814,5,42,Hillcrest,Townhouse,Needs renovation,Average,355387.47
+3273,4,75,Riverside,Detached,Excellent,High,734742.05
+2846,5,17,Hillcrest,Condo,Fair,High,678342.95
+1204,5,36,Riverside,Detached,Good,Average,378721.74
+2547,4,11,Downtown,Condo,Good,High,605588.6
+2719,3,46,Riverside,Apartment,Fair,Average,501888.93
+1567,1,15,Suburb,Condo,Excellent,Low,341567.49
+2741,1,39,Suburb,Condo,Needs renovation,Average,474309.95
+3206,2,27,Hillcrest,Townhouse,Needs renovation,Average,660234.9
+2970,3,15,Downtown,Condo,Excellent,Low,708410.58
+2812,4,7,Riverside,Condo,Good,Top,684260.3
+2440,3,41,Hillcrest,Condo,Excellent,High,555008.88
+1384,1,76,Riverside,Condo,Fair,Low,194521.69
+2906,2,16,Downtown,Townhouse,Needs renovation,Top,646011.3
+1656,5,32,Hillcrest,Condo,Needs renovation,Top,370643.22
+2143,5,18,Riverside,Detached,Fair,Low,498900.82
+1512,2,65,Hillcrest,Condo,Needs renovation,Low,265263.76
+1508,5,33,Hillcrest,Detached,Excellent,Average,443300.15
+1057,4,78,Hillcrest,Condo,Needs renovation,High,197453.44
+3388,5,19,Suburb,Apartment,Excellent,High,745386.97
+1028,5,6,Hillcrest,Apartment,Needs renovation,Average,272231.26
+850,4,47,Hillcrest,Detached,Needs renovation,High,280237.97
+3315,2,52,Riverside,Detached,Fair,Low,664076.34
+2210,4,80,Downtown,Apartment,Needs renovation,High,425641.41
+1870,2,70,Riverside,Townhouse,Fair,Top,383945.13
+2739,2,71,Suburb,Townhouse,Fair,High,486347.33
+1712,4,51,Suburb,Apartment,Good,Average,342488.07
+971,3,29,Downtown,Condo,Good,Average,304928.39
+2716,3,34,Suburb,Townhouse,Needs renovation,Top,552695.59
+1110,2,10,Downtown,Detached,Needs renovation,Low,232302.45
+2204,3,34,Suburb,Detached,Needs renovation,Average,417478.07
+3353,1,29,Suburb,Apartment,Needs renovation,Low,584552.69
+3315,4,2,Suburb,Apartment,Needs renovation,Top,664880.38
+1646,3,16,Riverside,Condo,Fair,Average,332454.78
+2863,5,43,Riverside,Apartment,Good,Top,705535.53
+2377,3,29,Suburb,Townhouse,Fair,High,497036.46
+1990,3,80,Suburb,Apartment,Fair,High,361808.35
+1005,1,38,Hillcrest,Apartment,Fair,High,238688.12
+1691,1,77,Riverside,Apartment,Good,Low,292890.11
+2491,2,53,Riverside,Condo,Fair,High,476490.66
+3462,2,3,Riverside,Detached,Needs renovation,High,777501.87
+614,2,16,Suburb,Apartment,Fair,Top,195200.15
+2682,2,57,Downtown,Detached,Needs renovation,High,581008.43
+3055,4,44,Riverside,Condo,Fair,Top,662707.23
+3359,1,24,Downtown,Apartment,Excellent,Top,734937.07
+1829,2,42,Suburb,Condo,Fair,High,392358.25
+943,1,73,Hillcrest,Townhouse,Needs renovation,Average,144961.68
+1386,2,31,Hillcrest,Apartment,Good,Low,322662.17
+3067,4,3,Riverside,Apartment,Needs renovation,Average,561375.25
+3146,1,25,Downtown,Detached,Needs renovation,Top,629758.53
+2448,2,75,Downtown,Townhouse,Needs renovation,Low,450097.28
+956,1,61,Downtown,Condo,Excellent,Average,248952.52
+953,5,67,Hillcrest,Detached,Excellent,High,311510.81
+1987,4,73,Hillcrest,Detached,Good,Low,478475.24
+2306,2,9,Suburb,Condo,Good,Top,583982.02
+693,1,22,Downtown,Townhouse,Good,High,296679.01
+2590,1,4,Downtown,Apartment,Good,Low,548167.05
+2179,3,0,Hillcrest,Condo,Good,Low,513441.13
+635,4,67,Riverside,Townhouse,Excellent,High,274192.66
+877,3,75,Downtown,Apartment,Good,Top,289413.2
+1917,5,12,Downtown,Detached,Needs renovation,Top,510671.61
+2696,2,58,Riverside,Detached,Fair,Top,587934.44
+2994,2,43,Suburb,Condo,Excellent,Low,606735.37
+1851,3,5,Hillcrest,Condo,Fair,High,463526.91
+1456,2,74,Riverside,Apartment,Needs renovation,Low,206153.09
+3409,5,70,Suburb,Townhouse,Excellent,Low,697617.87
+1930,1,45,Downtown,Apartment,Good,High,468395.81
+1514,3,57,Downtown,Condo,Good,Average,397458.02
+1883,3,32,Downtown,Townhouse,Fair,High,468075.26
+635,1,64,Hillcrest,Townhouse,Needs renovation,Top,201677.73
+1475,3,36,Suburb,Townhouse,Fair,Low,284438.86
+2095,3,80,Hillcrest,Apartment,Fair,High,451674.34
+3264,2,5,Downtown,Detached,Excellent,Top,840582.89
+2741,1,13,Downtown,Townhouse,Fair,Average,665455.65
+2866,1,78,Hillcrest,Detached,Needs renovation,High,522867.95
+2180,1,23,Downtown,Condo,Fair,Average,441466.37
+920,3,25,Downtown,Detached,Excellent,Top,409569.95
+1734,1,64,Suburb,Condo,Fair,Low,286450.85
+3492,5,15,Suburb,Detached,Fair,Top,828813.47
+728,2,41,Downtown,Apartment,Good,Top,236430.63
+3150,4,23,Riverside,Apartment,Good,Top,726922.96
+2585,4,16,Suburb,Townhouse,Fair,Average,567961.58
+1423,3,78,Riverside,Townhouse,Excellent,High,389556.2
+2856,5,16,Riverside,Townhouse,Good,Average,635655.09
+3027,1,7,Downtown,Condo,Needs renovation,Average,630753.97
+725,2,54,Riverside,Detached,Fair,Top,266633.12
+908,2,70,Hillcrest,Condo,Excellent,High,289429.61
+2531,1,10,Suburb,Townhouse,Fair,High,523688.69
+3498,2,57,Hillcrest,Detached,Good,Low,732992.7
+669,2,43,Downtown,Townhouse,Good,Top,268751.61
+2531,4,67,Downtown,Townhouse,Good,High,604299.63
+996,2,10,Suburb,Detached,Excellent,Top,365058.37
+2486,5,79,Downtown,Detached,Needs renovation,Low,485166.88
+2408,4,50,Suburb,Condo,Good,High,490225.21
+862,5,68,Hillcrest,Condo,Good,High,255159.09
+2574,1,29,Riverside,Apartment,Needs renovation,High,479773.31
+3202,5,76,Suburb,Townhouse,Good,Low,627286.1
+3104,4,50,Suburb,Detached,Needs renovation,Average,602103.59
+684,5,10,Downtown,Condo,Fair,Average,261640.33
+1313,2,74,Hillcrest,Condo,Fair,High,263056.98
+1298,5,64,Downtown,Apartment,Needs renovation,Low,287681.5
+1915,3,24,Hillcrest,Condo,Excellent,Average,482407.23
+1014,1,44,Suburb,Apartment,Needs renovation,High,144084.33
+3078,3,31,Downtown,Detached,Fair,Low,674199.66
+2853,1,44,Suburb,Townhouse,Excellent,Top,585027.24
+2945,5,78,Downtown,Apartment,Excellent,High,645136.64
+1174,2,72,Suburb,Apartment,Needs renovation,Low,160046.82
+642,2,17,Hillcrest,Detached,Fair,Low,170824.45
+3241,3,78,Hillcrest,Detached,Good,Top,757119.35
+1438,3,35,Hillcrest,Detached,Excellent,Average,471118.41
+2503,1,57,Riverside,Apartment,Excellent,Top,542003.62
+3238,5,61,Suburb,Apartment,Good,Average,640235.32
+704,5,39,Riverside,Apartment,Needs renovation,Average,184597.18
+615,4,36,Hillcrest,Detached,Excellent,Average,284630.27
+615,4,36,Riverside,Detached,Needs renovation,High,227994.39
+1053,3,69,Hillcrest,Detached,Needs renovation,Low,206661.28
+749,3,31,Riverside,Apartment,Good,Average,200979.94
+2978,3,22,Suburb,Apartment,Good,Average,577256.59
+2357,1,29,Downtown,Detached,Needs renovation,Low,488726.18
+3443,1,15,Suburb,Detached,Needs renovation,Average,682189.23
+2925,2,31,Downtown,Townhouse,Good,High,662997.18
+3394,3,9,Downtown,Apartment,Fair,High,687038.77
+1292,1,7,Riverside,Apartment,Good,Low,266192.33
+1434,1,58,Riverside,Apartment,Fair,Top,302784.99
+3064,5,6,Suburb,Townhouse,Good,Top,767222.91
+1310,2,46,Riverside,Detached,Fair,High,338243.12
+766,3,63,Downtown,Townhouse,Fair,Top,237507.59
+2541,3,58,Riverside,Condo,Fair,Average,510334.6
+2923,4,36,Riverside,Detached,Good,Top,700752.53
+3408,4,15,Suburb,Apartment,Good,High,703482.87
+3291,2,75,Suburb,Detached,Good,High,644918.52
+948,5,67,Downtown,Detached,Good,Low,340551.22
+2839,2,49,Suburb,Townhouse,Needs renovation,High,457439.8
+3054,5,7,Suburb,Detached,Excellent,Top,793366.48
+2625,3,2,Hillcrest,Townhouse,Good,Top,650106.38
+2978,1,25,Suburb,Condo,Good,Average,575281.48
+3030,4,12,Hillcrest,Condo,Excellent,Low,739907.88
+1895,1,69,Downtown,Detached,Excellent,High,473146.72
+716,4,16,Suburb,Townhouse,Good,Low,205478.27
+1923,1,22,Downtown,Apartment,Excellent,Low,445080.14
+1185,2,79,Downtown,Detached,Fair,High,311546.18
+929,4,66,Hillcrest,Apartment,Good,Top,269773.61
+962,5,17,Riverside,Townhouse,Fair,Average,243513.53
+2623,3,31,Suburb,Apartment,Good,Average,503597.55
+2063,1,41,Suburb,Townhouse,Needs renovation,Average,388473.35
+2166,2,53,Suburb,Condo,Excellent,Average,458049.42
+2761,5,75,Downtown,Condo,Needs renovation,Low,530757.18
+2190,4,70,Downtown,Townhouse,Good,High,517664.47
+2427,1,79,Downtown,Detached,Needs renovation,High,466272.56
+849,2,3,Hillcrest,Condo,Needs renovation,Average,251059.24
+3069,2,19,Downtown,Detached,Excellent,Average,734615.2
+1901,1,45,Suburb,Condo,Excellent,Top,432595.75
+1050,5,3,Riverside,Apartment,Needs renovation,Low,263703.56
+2959,4,28,Downtown,Apartment,Needs renovation,Low,552360.99
+2731,1,12,Riverside,Apartment,Excellent,Low,562911.82
+753,4,75,Downtown,Townhouse,Excellent,Top,311296.17
+1160,3,5,Downtown,Townhouse,Needs renovation,Average,300306.75
+645,1,12,Downtown,Condo,Good,Low,218790.28
+1385,3,15,Hillcrest,Condo,Fair,Top,429091.73
+890,1,12,Suburb,Detached,Good,Low,254806.21
+2659,2,46,Hillcrest,Townhouse,Fair,Average,481768.65
+2115,5,29,Riverside,Apartment,Needs renovation,Low,412757.47
+3443,4,73,Downtown,Apartment,Fair,High,682987.0
+2774,1,21,Suburb,Condo,Good,High,573506.25
+2374,5,43,Hillcrest,Condo,Excellent,Top,624768.68
+2077,3,53,Suburb,Detached,Needs renovation,Average,396443.04
+758,5,50,Downtown,Townhouse,Excellent,Average,305124.7
+803,4,64,Riverside,Detached,Good,Top,315266.11
+2387,2,16,Hillcrest,Townhouse,Excellent,Top,610707.98
+612,3,41,Suburb,Condo,Excellent,Low,160567.84
+722,3,64,Hillcrest,Townhouse,Needs renovation,High,253954.54
+1235,4,69,Suburb,Townhouse,Needs renovation,Top,240303.56
+3164,2,50,Downtown,Townhouse,Excellent,High,726023.57
+1931,2,52,Hillcrest,Apartment,Needs renovation,High,327388.49
+2658,2,69,Hillcrest,Townhouse,Needs renovation,Low,478251.71
+1793,2,50,Suburb,Condo,Fair,Low,288409.36
+1102,1,76,Hillcrest,Detached,Excellent,Low,285898.18
+1676,1,10,Downtown,Detached,Excellent,Low,495806.62
+866,5,28,Hillcrest,Townhouse,Good,Top,357480.24
+2834,1,9,Downtown,Detached,Needs renovation,High,633230.24
+1132,5,7,Hillcrest,Townhouse,Fair,Top,333179.88
+1691,1,38,Downtown,Apartment,Good,Average,423102.38
+3443,4,18,Suburb,Townhouse,Needs renovation,Top,671742.97
+2317,2,32,Hillcrest,Detached,Good,Low,575474.02
+1930,3,35,Downtown,Apartment,Needs renovation,Top,447438.6
+2175,2,50,Downtown,Apartment,Fair,Low,429933.32
+2874,3,76,Hillcrest,Condo,Needs renovation,Low,483545.38
+1338,3,68,Downtown,Detached,Good,Low,354429.75
+2446,3,30,Suburb,Townhouse,Excellent,Top,582506.96
+3131,2,26,Hillcrest,Detached,Needs renovation,Average,639905.99
+2260,3,62,Suburb,Detached,Excellent,Average,510753.19
+1895,5,10,Riverside,Townhouse,Good,Average,441134.74
+1021,3,43,Riverside,Townhouse,Excellent,Top,379124.6
+1320,2,34,Suburb,Condo,Excellent,Average,318972.32
+3344,1,14,Suburb,Apartment,Needs renovation,Low,554199.99
+2170,2,49,Suburb,Condo,Good,Average,416491.82
+1474,1,25,Downtown,Townhouse,Good,Average,388781.49
+1813,1,15,Suburb,Apartment,Needs renovation,High,302496.09
+2276,5,52,Suburb,Apartment,Fair,Top,416500.61
+2159,1,14,Suburb,Apartment,Excellent,Low,458198.25
+2630,3,54,Downtown,Townhouse,Good,Top,638777.57
+1346,5,13,Suburb,Detached,Fair,Low,335589.2
+2483,5,35,Suburb,Detached,Fair,High,531742.43
+1884,1,65,Downtown,Condo,Excellent,Average,434843.39
+3328,1,18,Hillcrest,Townhouse,Fair,Average,638226.69
+1058,2,62,Suburb,Detached,Needs renovation,Average,167959.24
+1030,3,58,Riverside,Townhouse,Good,Average,250432.55
+1939,5,73,Suburb,Condo,Excellent,Top,494418.48
+2074,2,13,Suburb,Condo,Needs renovation,Top,411554.73
+2604,1,57,Suburb,Townhouse,Fair,Top,498223.34
+1772,2,75,Riverside,Condo,Fair,Average,374327.31
+3250,5,61,Hillcrest,Detached,Needs renovation,High,693911.56
+1975,1,15,Hillcrest,Detached,Good,Average,502474.86
+975,2,66,Downtown,Apartment,Fair,Top,230857.48
+945,1,8,Suburb,Townhouse,Needs renovation,High,189990.71
+3423,1,47,Downtown,Condo,Fair,Average,606179.84
+989,5,40,Riverside,Townhouse,Excellent,Average,356238.51
+3349,1,43,Hillcrest,Condo,Excellent,Average,717327.74
+1406,2,42,Downtown,Condo,Good,High,364800.85
+870,5,2,Riverside,Condo,Fair,High,281369.33
+1483,4,41,Downtown,Apartment,Excellent,Average,421443.61
+2383,1,75,Suburb,Detached,Needs renovation,Top,409572.25
+1841,3,35,Riverside,Apartment,Good,Top,431132.97
+2878,5,22,Suburb,Condo,Good,Average,589832.43
+2372,3,80,Hillcrest,Apartment,Good,Top,560247.73
+1762,3,8,Suburb,Apartment,Needs renovation,Low,332851.39
+2441,3,39,Suburb,Condo,Good,Top,485212.68
+3418,4,41,Downtown,Detached,Good,Average,738495.96
+1794,1,38,Downtown,Detached,Excellent,High,497411.36
+1045,5,74,Hillcrest,Condo,Needs renovation,Average,204688.99
+1785,5,34,Hillcrest,Townhouse,Good,Average,432590.44
+3037,1,78,Suburb,Detached,Excellent,Average,667079.06
+1231,5,5,Riverside,Apartment,Fair,High,339893.5
+3353,5,59,Downtown,Detached,Good,Low,757310.41
+2306,4,48,Hillcrest,Apartment,Needs renovation,Top,462579.63
+2345,2,19,Hillcrest,Apartment,Good,Top,572056.85
+1519,3,18,Downtown,Condo,Good,High,413709.18
+3270,5,58,Suburb,Apartment,Needs renovation,High,589316.42
+704,1,51,Suburb,Detached,Needs renovation,High,163095.05
+1466,5,49,Riverside,Detached,Good,Low,349055.06
+1813,5,4,Hillcrest,Condo,Needs renovation,High,477665.7
+1984,4,48,Downtown,Detached,Fair,Low,466479.73
+1975,2,79,Riverside,Detached,Needs renovation,High,420423.61
+1029,3,1,Downtown,Detached,Excellent,Average,373434.51
+1254,1,37,Suburb,Detached,Good,High,301340.87
+876,5,40,Suburb,Townhouse,Excellent,Top,297632.49
+2260,2,72,Hillcrest,Apartment,Needs renovation,Low,377257.44
+1617,1,22,Suburb,Detached,Needs renovation,High,339909.58
+2241,4,38,Downtown,Townhouse,Good,Average,530569.7
+2310,4,58,Riverside,Detached,Good,Average,511248.27
+2636,4,4,Downtown,Detached,Excellent,High,687215.09
+2186,1,64,Suburb,Apartment,Excellent,Top,461667.9
+2479,4,66,Suburb,Condo,Excellent,Low,498180.33
+2303,4,58,Hillcrest,Apartment,Needs renovation,Top,453199.83
+2492,4,52,Riverside,Apartment,Fair,Top,563437.24
+2388,5,60,Riverside,Detached,Excellent,High,608781.86
+1517,2,63,Downtown,Detached,Good,High,442111.07
+1314,2,73,Riverside,Detached,Excellent,Average,336488.7
+2884,5,34,Riverside,Detached,Good,Low,664639.41
+1594,3,36,Hillcrest,Townhouse,Needs renovation,High,359133.1
+2193,3,51,Hillcrest,Townhouse,Fair,Top,462399.44
+1171,2,15,Downtown,Detached,Excellent,Low,421988.46
+1851,4,69,Riverside,Townhouse,Good,High,435701.16
+2136,4,62,Suburb,Townhouse,Needs renovation,High,425340.46
+2416,1,51,Riverside,Apartment,Needs renovation,Top,427179.28
+2127,3,24,Downtown,Townhouse,Excellent,Average,548138.89
+1646,5,28,Hillcrest,Detached,Excellent,Average,479408.69
+3390,2,35,Suburb,Townhouse,Excellent,Average,738599.96
+2087,2,53,Suburb,Condo,Needs renovation,Top,394745.23
