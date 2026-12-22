@@ -53,7 +53,6 @@ The notebook also shows input-shape requirements and a test containing categorie
 
 `Encoders/encoding_dataset.csv` is the shared dataset used by the encoder notebooks.
 
-The two employee-specific CSV files previously present under `Encoders/` are not included in the current working tree and are recorded as deletions in Git. Confirm whether those datasets should be restored before publishing the repository if they are still required.
 
 ## Setup
 
@@ -85,28 +84,3 @@ The encoder notebooks can also be opened in VS Code by selecting the project Pyt
 - scikit-learn
 - Matplotlib
 - seaborn
-
-## Recent changes
-
-- Replaced the initial ignore-all virtual-environment template with Python-specific ignore rules.
-- Ignored Python bytecode/cache directories and common virtual-environment directories (`.venv`, `venv`, `env`, `Include`, `Lib`, `Scripts`, `share`, and `pyvenv.cfg`).
-- Added the project `.gitignore`, README, requirements, encoder notebooks, and shared dataset to the repository.
-- Added `Encoders/one_hot_encoder.ipynb` for categorical one-hot encoding examples.
-- Re-executed and refreshed `Encoders/Label_encoder.ipynb`, including saved execution counts and outputs.
-- Removed `Encoders/employee_encoding_dataset.csv` and `Encoders/employee_salary_dataset.csv` from the current working tree.
-
-## GitHub authentication and push
-
-If GitHub CLI is installed:
-
-```powershell
-gh auth login
-```
-
-After authentication:
-
-```powershell
-git push -u origin main
-```
-
-HTTPS push may also use a configured Windows or VS Code credential provider. Personal access tokens and passwords should not be written in repository documentation or committed to source control.
