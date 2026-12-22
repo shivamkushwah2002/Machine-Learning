@@ -53,7 +53,7 @@ The notebook also shows input-shape requirements and a test containing categorie
 
 `Encoders/encoding_dataset.csv` is the shared dataset used by the encoder notebooks.
 
-The two employee-specific CSV files previously present under `Encoders/` are not included in the current working tree and are recorded as deletions for the next Git update. Confirm whether those datasets should be restored before publishing the repository if they are still required.
+The two employee-specific CSV files previously present under `Encoders/` are not included in the current working tree and are recorded as deletions in Git. Confirm whether those datasets should be restored before publishing the repository if they are still required.
 
 ## Setup
 
