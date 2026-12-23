@@ -14,6 +14,15 @@ MachineLearning/
 |-- requirements.txt
 `-- README.md
 ```
+## Dependencies
+
+`requirements.txt` contains:
+
+- NumPy
+- pandas
+- scikit-learn
+- Matplotlib
+- seaborn
 
 ## Encoder notebooks
 
@@ -54,33 +63,39 @@ The notebook also shows input-shape requirements and a test containing categorie
 `Encoders/encoding_dataset.csv` is the shared dataset used by the encoder notebooks.
 
 
-## Setup
+## New Encoding Techniques Notebook
 
-Create and activate a virtual environment, then install dependencies:
+### Encoding Techniques Notebook
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
+`Encoders/encoding_techniques.ipynb` adds an end-to-end comparison of three categorical encoding approaches using the Students Performance dataset:
 
-If PowerShell blocks virtual-environment activation, activate it through a permitted shell or adjust the execution policy for the local environment.
+- `LabelEncoder` is applied to `gender`, `lunch`, and `test preparation course`;
+- `OneHotEncoder` is applied to `race/ethnicity` with unknown-category handling and dense output enabled;
+- `OrdinalEncoder` is applied to `parental level of education` using an explicit education-level category order; and
+- the encoded training and test frames are prepared as the final dataset.
 
-Install Jupyter if needed and start the notebook server:
+The notebook reads `Encoders/StudentsPerformance.csv`, uses `math score` as the target column, and creates an 80/20 train-test split with `random_state=42`.
 
-```powershell
-python -m pip install jupyter
-python -m jupyter notebook
-```
+The explicit ordinal category order used by the notebook is:
 
-The encoder notebooks can also be opened in VS Code by selecting the project Python environment.
+1. `high school`
+2. `some high school`
+3. `some college`
+4. `associate's degree`
+5. `bachelor's degree`
+6. `master's degree`
 
-## Dependencies
+### Students Performance Dataset
 
-`requirements.txt` contains:
+`Encoders/StudentsPerformance.csv` contains 1,000 rows and these columns:
 
-- NumPy
-- pandas
-- scikit-learn
-- Matplotlib
-- seaborn
+- `gender`
+- `race/ethnicity`
+- `parental level of education`
+- `lunch`
+- `test preparation course`
+- `math score`
+- `reading score`
+- `writing score`
+
+The notebook selects `math score` as the target and uses the remaining columns as features.
